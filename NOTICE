@@ -1,0 +1,11 @@
+Melbourne goes home
+The scheduled trams, trains and buses near the centre of Melbourne through the evening of Tuesday 22 December 2026.
+Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+CODE (python/): MIT licence (LICENSE).
+DATA (data/): CC BY 4.0 (LICENSE-DATA), made from Transport Victoria, GTFS Schedule, file of 18 December 2026, CC BY 4.0.
+PICTURES (visuals/): buildings from the City of Melbourne's 2023 Building Footprints and Building information (CLUE),
+CC BY 4.0. Streets, water, parks and other buildings (c) OpenStreetMap contributors, ODbL 1.0, tiles Protomaps. Street
+lamps, lit windows and colours are generated.
+
+Independent work, not endorsed by Transport Victoria, the City of Melbourne or OpenStreetMap.
